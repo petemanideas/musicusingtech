@@ -82,5 +82,65 @@
   var f = document.getElementById('site-footer');
   if(h) h.innerHTML = header;
   if(f) f.innerHTML = footer;
-	
+
+  /* Inline Kit signup: turn "Get the Free Cheat Sheet" buttons in page content
+     into an email form, so readers can sign up without leaving the page.
+     Uses the same Kit form as /quickguide/ (form 9650344). If JavaScript is
+     off, the original link to /quickguide/ stays in place. */
+  var KIT_FORM_ID = '9650344';
+  var KIT_ACTION = 'https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions';
+
+  var css = document.createElement('style');
+  css.textContent =
+    '.mut-kit-form{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:460px;margin:0 auto}' +
+    '.mut-kit-form input[type=email]{flex:1 1 220px;min-width:0;padding:12px 14px;font-size:15px;border:1px solid #ccc;border-radius:4px;color:#111;background:#fff}' +
+    '.mut-kit-form button{flex:0 0 auto;padding:12px 22px;font-size:15px;font-weight:700;border:0;border-radius:4px;background:#0066cc;color:#fff;cursor:pointer}' +
+    '.mut-kit-form button[disabled]{opacity:.6;cursor:default}' +
+    '.mut-kit-msg{width:100%;font-size:14px;margin:6px 0 0;text-align:center}' +
+    '.mut-kit-more{display:block;font-size:13px;margin-top:8px;text-align:center}';
+  document.head.appendChild(css);
+
+  function buildForm(link){
+    var form = document.createElement('form');
+    form.className = 'mut-kit-form';
+    form.action = KIT_ACTION;
+    form.method = 'post';
+    form.innerHTML =
+      '<input type="email" name="email_address" placeholder="Your email address" aria-label="Email address" required>' +
+      '<button type="submit">Send Me the Cheat Sheet</button>' +
+      '<p class="mut-kit-msg" role="status" aria-live="polite"></p>';
+    var more = document.createElement('a');
+    more.className = 'mut-kit-more';
+    more.href = link.getAttribute('href');
+    more.textContent = "See what's inside the cheat sheet";
+    if (link.style && link.style.color) more.style.color = '#8ab4f8';
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var btn = form.querySelector('button');
+      var msg = form.querySelector('.mut-kit-msg');
+      btn.disabled = true;
+      msg.textContent = 'Sending...';
+      if (window.gtag) { try { gtag('event', 'generate_lead', { form: 'kit_cheat_sheet', page: location.pathname }); } catch(_){} }
+      fetch(KIT_ACTION, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json().catch(function(){ return {}; }); })
+        .then(function(){
+          form.innerHTML = '<p class="mut-kit-msg"><strong>Nearly there!</strong> Check your inbox and click the confirm link to get your cheat sheet.</p>';
+        })
+        .catch(function(){ form.submit(); }); /* fall back to Kit's own page */
+    });
+    return [form, more];
+  }
+
+  var links = document.querySelectorAll('a[href$="quickguide/"]');
+  for (var i = 0; i < links.length; i++) {
+    var a = links[i];
+    if (a.closest('nav, header, footer, .mut-kit-form')) continue;
+    if (!/get (my|the) free cheat sheet/i.test(a.textContent)) continue;
+    var parts = buildForm(a);
+    a.parentNode.insertBefore(parts[0], a);
+    a.parentNode.insertBefore(parts[1], a);
+    a.parentNode.removeChild(a);
+  }
+
 })();
