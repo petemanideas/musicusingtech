@@ -18,7 +18,13 @@
           <li><a href="${root}home-studio-guide/">The Home Studio Setup Guide</a></li>
           <li><a href="${root}tools/wavelab/">Wave Lab — Free Audio Tool</a></li>
           <li><a href="${root}music-production-deals/">Music Production Deals</a></li>
-          <li class="submenu-label">Start here</li>
+        </ul>
+      </div>
+
+      <div class="menu-item has-submenu">
+        <a class="submenu-toggle" href="${root}what-is-a-vst-plugin/">Start Here</a>
+        <ul class="submenu">
+          <li class="submenu-label">Basics</li>
           <li><a href="${root}what-is-a-vst-plugin/">What Is a VST Plugin?</a></li>
           <li><a href="${root}what-is-midi-in-music-production/">What Is MIDI?</a></li>
           <li><a href="${root}what-is-an-audio-interface/">What Is an Audio Interface?</a></li>
