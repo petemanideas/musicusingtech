@@ -24,20 +24,23 @@
       <div class="menu-item has-submenu">
         <a class="submenu-toggle" href="${root}what-is-a-vst-plugin/">Start Here</a>
         <ul class="submenu">
-          <li class="submenu-label">Basics</li>
+          <li class="submenu-label">1. The basics</li>
           <li><a href="${root}what-is-a-vst-plugin/">What Is a VST Plugin?</a></li>
           <li><a href="${root}what-is-midi-in-music-production/">What Is MIDI?</a></li>
           <li><a href="${root}what-is-an-audio-interface/">What Is an Audio Interface?</a></li>
+          <li class="submenu-label">2. Choosing an audio interface</li>
           <li><a href="${root}how-many-audio-interface-inputs/">How Many Inputs Do You Need?</a></li>
           <li><a href="${root}usb-vs-thunderbolt-audio-interface/">USB vs Thunderbolt</a></li>
-          <li class="submenu-label">REAPER how-tos</li>
-          <li><a href="${root}how-to-install-vst-plugins-in-reaper/">Install VST Plugins in REAPER</a></li>
-          <li><a href="${root}how-to-use-midi-keyboard-with-reaper/">Use a MIDI Keyboard With REAPER</a></li>
-          <li><a href="${root}how-to-record-vocals-in-reaper/">Record Vocals in REAPER</a></li>
-          <li><a href="${root}how-to-record-guitar-in-reaper/">Record Guitar in REAPER</a></li>
-          <li class="submenu-label">Choosing a MIDI keyboard</li>
+          <li><a href="${root}best-audio-interfaces-for-beginners/">Best for Beginners</a></li>
+          <li class="submenu-label">3. Choosing a MIDI keyboard</li>
           <li><a href="${root}25-vs-49-vs-61-key-midi-keyboard/">25 vs 49 vs 61 Keys</a></li>
           <li><a href="${root}do-you-need-weighted-keys-midi/">Do You Need Weighted Keys?</a></li>
+          <li><a href="${root}best-midi-keyboards-for-beginners/">Best for Beginners</a></li>
+          <li class="submenu-label">4. REAPER how-tos</li>
+          <li><a href="${root}how-to-install-vst-plugins-in-reaper/">Install VST Plugins</a></li>
+          <li><a href="${root}how-to-use-midi-keyboard-with-reaper/">Use a MIDI Keyboard</a></li>
+          <li><a href="${root}how-to-record-vocals-in-reaper/">Record Vocals</a></li>
+          <li><a href="${root}how-to-record-guitar-in-reaper/">Record Guitar</a></li>
         </ul>
       </div>
 
