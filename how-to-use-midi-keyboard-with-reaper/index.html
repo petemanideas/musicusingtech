@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>How To Use Midi Keyboard With Reaper</title>
+  <title>How to Use a MIDI Keyboard With REAPER (Step by Step)</title>
   <link rel="canonical" href="https://musicusingtech.com/how-to-use-midi-keyboard-with-reaper/">
-  <meta name="robots" content="noindex, follow">
-  <meta name="description" content="How To Use Midi Keyboard With Reaper guide for music production." />
+  <meta name="description" content="Connect a MIDI keyboard to REAPER, enable the input, add a virtual instrument, arm the track and record. Includes fixes for no sound and device not found." />
 
   <style>
     :root { --primary:#236373; --dark:#121212; --light:#f7f7f7; --white:#ffffff; }
@@ -78,28 +77,26 @@
 
 	
   <link rel="stylesheet" href="../shared/site-shell.css" />
-<meta property="og:title" content="How To Use Midi Keyboard With Reaper">
+<meta property="og:title" content="How to Use a MIDI Keyboard With REAPER (Step by Step)">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://musicusingtech.com/how-to-use-midi-keyboard-with-reaper/">
 <meta property="og:site_name" content="Music Using Tech">
 <meta property="og:image" content="https://musicusingtech.com/musicusingtech.webp">
-<meta property="og:description" content="How To Use Midi Keyboard With Reaper guide for music production.">
+<meta property="og:description" content="Connect a MIDI keyboard to REAPER, enable the input, add a virtual instrument, arm the track and record. Includes fixes for no sound and device not found.">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How To Use Midi Keyboard With Reaper", "mainEntityOfPage": "https://musicusingtech.com/how-to-use-midi-keyboard-with-reaper/", "author": {"@type": "Person", "name": "Peter Somerville"}, "publisher": {"@type": "Organization", "name": "Music Using Tech", "url": "https://musicusingtech.com/"}, "description": "How To Use Midi Keyboard With Reaper guide for music production."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Use a MIDI Keyboard With REAPER (Step by Step)", "description": "Connect a MIDI keyboard to REAPER, enable the input, add a virtual instrument, arm the track and record. Includes fixes for no sound and device not found.", "mainEntityOfPage": "https://musicusingtech.com/how-to-use-midi-keyboard-with-reaper/", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "name": "Peter Somerville"}, "publisher": {"@type": "Organization", "name": "Music Using Tech", "url": "https://musicusingtech.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need drivers for my MIDI keyboard?", "acceptedAnswer": {"@type": "Answer", "text": "Most USB keyboards are class compliant and need no driver. Install the maker's software only if the keyboard comes with extra features such as templates."}}, {"@type": "Question", "name": "Why can I hear no sound from my keyboard?", "acceptedAnswer": {"@type": "Answer", "text": "The keyboard only sends notes. You need an instrument plugin on the track, record monitoring on, and your audio output set correctly."}}, {"@type": "Question", "name": "Can I use more than one MIDI keyboard?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enable each one in the MIDI Devices list and choose which to listen to on each track's input."}}, {"@type": "Question", "name": "Do I need an audio interface?", "acceptedAnswer": {"@type": "Answer", "text": "Not to get started. It helps by reducing latency and improving sound quality."}}]}]}</script>
 </head>
 
 <body>
 <div id="site-header"></div>
 <main class="container">
   <section class="hero">
-    <h1>How To Use Midi Keyboard With Reaper</h1>
-    <p>
-      Quick, practical picks for finding the best audio interface for REAPER users.
-      On Windows, stability mostly comes down to good <strong>ASIO</strong> drivers; on Mac it’s <strong>Core Audio</strong>.
-    </p>
+    <h1>How to Use a MIDI Keyboard With REAPER</h1>
+    <p>Setting up a MIDI keyboard in REAPER takes a few minutes once you know the steps. You enable the device, create a track with an instrument on it, arm the track and press record. This guide walks through each step and then covers the most common problems.</p>
+    <p><small>Last updated: December 2026</small></p>
 
-    <a class="button" href="#top-picks">Jump to top picks</a>
-    <a class="button secondary" href="../audio-interface-blog/">Read the Audio Interface Blog</a>
+    <a class="button" href="#steps">Jump to the steps</a>
+    <a class="button secondary" href="../best-midi-keyboards-for-reaper/">See best MIDI keyboards for REAPER</a>
 
     <div class="disclosure" role="note" aria-label="Affiliate disclosure">
       <strong>Affiliate disclosure:</strong> Some links on this page may be affiliate links.
@@ -108,60 +105,71 @@
     </div>
   </section>
 
-  <section class="card" id="top-picks">
-    <h2>Best audio interface for REAPER: top picks (quick answers)</h2>
-    <p>These cover the most common buying situations.</p>
+  <section class="card" id="before">
+    <h2>Before you start</h2>
+    <ul>
+<li>Plug the keyboard into your computer with its USB cable <strong>before</strong> opening REAPER, and switch it on if it has a power button.</li>
+<li>If the maker supplies a driver, install it. Most modern keyboards are class compliant and need nothing.</li>
+<li>Make sure you have a virtual instrument. REAPER includes a basic synth called <strong>ReaSynth</strong>, or you can use a plugin from our <a href="../best-free-synth-vst-plugins-for-reaper/">free synth list</a>.</li>
+</ul>
+  </section>
 
-    <div class="tablewrap" aria-label="Top audio interface picks">
-      <table>
-        <thead>
-          <tr>
-            <th>Pick</th>
-            <th>Why it’s good</th>
-            <th>Best for</th>
-            <th>Link</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Focusrite Scarlett 2i2</strong> <span class="tag">All-rounder</span></td>
-            <td>Simple, reliable, and a great first interface for vocals + guitar.</td>
-            <td>Beginners, home studio starters</td>
-            <td><a class="button" href="../go/scarlett-2i2/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>Focusrite Scarlett Solo</strong> <span class="tag">Budget</span></td>
-            <td>Lowest-cost clean entry point if you record one source at a time.</td>
-            <td>Solo creators, quick demos</td>
-            <td><a class="button" href="../go/scarlett-solo/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>M-Audio AIR 192×6</strong> <span class="tag">Alternative</span></td>
-            <td>Solid value alternative if you want something different from Focusrite.</td>
-            <td>Home recording on a budget</td>
-            <td><a class="button" href="../go/m-audio-air-192x6/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>More inputs (8+)</strong> <span class="tag">Expand</span></td>
-            <td>When you need multiple mics/instruments (bands, drums).</td>
-            <td>Bands, drums, multi-mic setups</td>
-            <td><a class="button" href="../audio-interface-blog/">See options</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+  <section class="card" id="steps">
+    <h2>Step-by-step setup</h2>
+    <ol>
+<li><strong>Enable the MIDI device.</strong> Open <strong>Preferences</strong> (Ctrl+P on Windows, Cmd+, on Mac) and go to <strong>Audio, MIDI Devices</strong>. Find your keyboard in the input list, right-click it and choose <strong>Enable input</strong>. Click OK.</li>
+<li><strong>Create an instrument track.</strong> Go to <strong>Track, Insert virtual instrument on new track</strong> and pick ReaSynth or your plugin. If you have not installed any, see <a href="../how-to-install-vst-plugins-in-reaper/">how to install VST plugins in REAPER</a>.</li>
+<li><strong>Set the track input.</strong> On the track's input selector (the small box beside the record-arm button), choose <strong>Input: MIDI</strong>, then your keyboard or <strong>All MIDI Inputs</strong>, and <strong>All channels</strong>.</li>
+<li><strong>Arm the track.</strong> Click the red record-arm button on the track.</li>
+<li><strong>Turn on monitoring.</strong> Enable <strong>Record monitoring</strong> so you hear the instrument as you play.</li>
+<li><strong>Play a few notes.</strong> The track meter should light up and you should hear sound.</li>
+<li><strong>Record.</strong> Press Ctrl+R (Cmd+R on Mac) or click the record button. Play, then press stop. A MIDI item appears on the track.</li>
+</ol>
+  </section>
 
-    <!-- Ad Slot (in-content). Add AdSense/Ezoic here later. -->
+  <section class="card" id="after">
+    <h2>Editing what you recorded</h2>
+    <p>Double-click the MIDI item to open the piano roll. You can move notes, change their length, fix timing with <strong>quantise</strong>, and adjust velocity in the lane at the bottom. A metronome, enabled from the toolbar, helps you stay in time while recording.</p>
+  </section>
+
+  <section class="card" id="fix">
+    <h2>Troubleshooting</h2>
+    <div class="tablewrap"><table style="min-width:760px"><thead><tr><th>Problem</th><th>Things to try</th></tr></thead><tbody>
+<tr><td><strong>Keyboard not listed in Preferences</strong></td><td>Unplug and replug it, close and reopen REAPER, try another USB port and avoid hubs. Check that the operating system sees the device.</td></tr>
+<tr><td><strong>Notes play but there is no sound</strong></td><td>Check an instrument is loaded on the track, record monitoring is on and the track and master are not muted. Make sure your audio device is selected under Preferences, Audio, Device.</td></tr>
+<tr><td><strong>Delay between pressing a key and hearing it</strong></td><td>Lower the buffer size in the audio settings or use an <a href="../what-is-an-audio-interface/">audio interface</a> with a proper driver.</td></tr>
+<tr><td><strong>Notes recorded but nothing plays back</strong></td><td>Confirm the instrument is before any effects that might silence it, and that the track's FX are not bypassed.</td></tr>
+<tr><td><strong>Stuck or hanging notes</strong></td><td>Press stop twice, or send an all-notes-off command from REAPER’s actions list.</td></tr>
+<tr><td><strong>Sustain pedal not working</strong></td><td>Make sure the pedal is plugged in before you switch on the keyboard and that the instrument responds to CC64.</td></tr>
+</tbody></table></div>
+  </section>
+
+  <section class="card" id="next">
+    <h2>Next steps</h2>
+    <p>If you are shopping for a keyboard, see <a href="../best-midi-keyboards-for-reaper/">best MIDI keyboards for REAPER</a>, or begin with <a href="../25-vs-49-vs-61-key-midi-keyboard/">choosing a size</a>. New to MIDI? Read <a href="../what-is-midi-in-music-production/">what MIDI is</a> first.</p>
+  </section>
+
+  <section class="card" id="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Do I need drivers for my MIDI keyboard?</h3>
+    <p>Most USB keyboards are class compliant and need no driver. Install the maker's software only if the keyboard comes with extra features such as templates.</p>
+    <h3>Why can I hear no sound from my keyboard?</h3>
+    <p>The keyboard only sends notes. You need an instrument plugin on the track, record monitoring on, and your audio output set correctly.</p>
+    <h3>Can I use more than one MIDI keyboard?</h3>
+    <p>Yes. Enable each one in the MIDI Devices list and choose which to listen to on each track's input.</p>
+    <h3>Do I need an audio interface?</h3>
+    <p>Not to get started. It helps by reducing latency and improving sound quality.</p>
+    
   </section>
 
   <section class="card">
-    <h2>Suggested next reads (internal links)</h2>
+    <h2>Keep reading</h2>
     <ul>
-            <li><a href="../how-to-install-vst-plugins-in-reaper/">How to Install VST Plugins in REAPER (Windows &amp; Mac)</a></li>
-      <li><a href="../wireless-midi/">Wireless MIDI (Bluetooth MIDI)</a> (new cluster)</li>
-<li><a href="../best-free-vst-plugins/">Best Free VST Plugins</a> (high traffic entry)</li>
-      <li><a href="../best-software-instruments/">Best Software Instruments</a> (paid upgrades)</li>
-      <li><a href="../midi-controllers-blog/">MIDI Controllers Blog</a></li>
+      <li><a href="../best-midi-keyboards-for-reaper/">Best MIDI Keyboards for REAPER (2026): Top Picks &amp; Setup</a></li>
+      <li><a href="../how-to-install-vst-plugins-in-reaper/">How to Add &amp; Install VST Plugins in REAPER (Windows &amp; Mac)</a></li>
+      <li><a href="../best-free-synth-vst-plugins-for-reaper/">REAPER Synth Plugins: 5 Best Free VST Synths (2026)</a></li>
+      <li><a href="../what-is-midi-in-music-production/">What Is MIDI in Music Production? A Plain-English Guide</a></li>
+      <li><a href="../25-vs-49-vs-61-key-midi-keyboard/">25 vs 49 vs 61 Key MIDI Keyboard: Which Size Should You Buy?</a></li>
     </ul>
   </section>
 </main>

@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>How To Record Guitar In Reaper</title>
+  <title>How to Record Guitar in REAPER: DI, Amp Sims and Mic&#x27;d Amps</title>
   <link rel="canonical" href="https://musicusingtech.com/how-to-record-guitar-in-reaper/">
-  <meta name="robots" content="noindex, follow">
-  <meta name="description" content="How To Record Guitar In Reaper guide for music production." />
+  <meta name="description" content="Record electric or acoustic guitar in REAPER. Compare direct input, amp simulators and mic&#x27;d amps, set levels and avoid latency and noise problems." />
 
   <style>
     :root { --primary:#236373; --dark:#121212; --light:#f7f7f7; --white:#ffffff; }
@@ -78,28 +77,26 @@
 
 	
   <link rel="stylesheet" href="../shared/site-shell.css" />
-<meta property="og:title" content="How To Record Guitar In Reaper">
+<meta property="og:title" content="How to Record Guitar in REAPER: DI, Amp Sims and Mic&#x27;d Amps">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://musicusingtech.com/how-to-record-guitar-in-reaper/">
 <meta property="og:site_name" content="Music Using Tech">
 <meta property="og:image" content="https://musicusingtech.com/musicusingtech.webp">
-<meta property="og:description" content="How To Record Guitar In Reaper guide for music production.">
+<meta property="og:description" content="Record electric or acoustic guitar in REAPER. Compare direct input, amp simulators and mic&#x27;d amps, set levels and avoid latency and noise problems.">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How To Record Guitar In Reaper", "mainEntityOfPage": "https://musicusingtech.com/how-to-record-guitar-in-reaper/", "author": {"@type": "Person", "name": "Peter Somerville"}, "publisher": {"@type": "Organization", "name": "Music Using Tech", "url": "https://musicusingtech.com/"}, "description": "How To Record Guitar In Reaper guide for music production."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Record Guitar in REAPER: DI, Amp Sims and Mic'd Amps", "description": "Record electric or acoustic guitar in REAPER. Compare direct input, amp simulators and mic'd amps, set levels and avoid latency and noise problems.", "mainEntityOfPage": "https://musicusingtech.com/how-to-record-guitar-in-reaper/", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "name": "Peter Somerville"}, "publisher": {"@type": "Organization", "name": "Music Using Tech", "url": "https://musicusingtech.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an amp to record electric guitar?", "acceptedAnswer": {"@type": "Answer", "text": "No. Plugging in directly and using an amp simulator is a very common and good-sounding approach."}}, {"@type": "Question", "name": "What is a DI signal?", "acceptedAnswer": {"@type": "Answer", "text": "A direct input signal is the clean guitar signal before any amp or effect. It can be re-amped or processed later."}}, {"@type": "Question", "name": "Why is my guitar quiet when plugged into the interface?", "acceptedAnswer": {"@type": "Answer", "text": "Make sure the input is set to instrument (Hi-Z) and raise the gain knob. A mic or line input will sound thin and quiet."}}, {"@type": "Question", "name": "Can I record guitar with a USB microphone?", "acceptedAnswer": {"@type": "Answer", "text": "For acoustic guitar, yes. For electric guitar, use an interface with an instrument input, or a dedicated guitar interface."}}]}]}</script>
 </head>
 
 <body>
 <div id="site-header"></div>
 <main class="container">
   <section class="hero">
-    <h1>How To Record Guitar In Reaper</h1>
-    <p>
-      Quick, practical picks for finding the best audio interface for REAPER users.
-      On Windows, stability mostly comes down to good <strong>ASIO</strong> drivers; on Mac it’s <strong>Core Audio</strong>.
-    </p>
+    <h1>How to Record Guitar in REAPER</h1>
+    <p>There are three common ways to record guitar at home: plug straight in and use an amp simulator, mic up an amplifier, or mic an acoustic guitar. Each works well, and the setup in REAPER is similar. This guide explains the options and walks through the steps.</p>
+    <p><small>Last updated: December 2026</small></p>
 
-    <a class="button" href="#top-picks">Jump to top picks</a>
-    <a class="button secondary" href="../audio-interface-blog/">Read the Audio Interface Blog</a>
+    <a class="button" href="#methods">Jump to the methods</a>
+    <a class="button secondary" href="../best-free-guitar-vst-plugins/">See free guitar VSTs</a>
 
     <div class="disclosure" role="note" aria-label="Affiliate disclosure">
       <strong>Affiliate disclosure:</strong> Some links on this page may be affiliate links.
@@ -108,70 +105,74 @@
     </div>
   </section>
 
-  <section class="card" id="top-picks">
-    <h2>Best audio interface for REAPER: top picks (quick answers)</h2>
-    <p>These cover the most common buying situations.</p>
-
-    <div class="tablewrap" aria-label="Top audio interface picks">
-      <table>
-        <thead>
-          <tr>
-            <th>Pick</th>
-            <th>Why it’s good</th>
-            <th>Best for</th>
-            <th>Link</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Focusrite Scarlett 2i2</strong> <span class="tag">All-rounder</span></td>
-            <td>Simple, reliable, and a great first interface for vocals + guitar.</td>
-            <td>Beginners, home studio starters</td>
-            <td><a class="button" href="../go/scarlett-2i2/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>Focusrite Scarlett Solo</strong> <span class="tag">Budget</span></td>
-            <td>Lowest-cost clean entry point if you record one source at a time.</td>
-            <td>Solo creators, quick demos</td>
-            <td><a class="button" href="../go/scarlett-solo/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>M-Audio AIR 192×6</strong> <span class="tag">Alternative</span></td>
-            <td>Solid value alternative if you want something different from Focusrite.</td>
-            <td>Home recording on a budget</td>
-            <td><a class="button" href="../go/m-audio-air-192x6/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>More inputs (8+)</strong> <span class="tag">Expand</span></td>
-            <td>When you need multiple mics/instruments (bands, drums).</td>
-            <td>Bands, drums, multi-mic setups</td>
-            <td><a class="button" href="../audio-interface-blog/">See options</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <!-- Ad Slot (in-content). Add AdSense/Ezoic here later. -->
+  <section class="card" id="methods">
+    <h2>Three ways to record guitar</h2>
+    <div class="tablewrap"><table style="min-width:800px"><thead><tr><th>Method</th><th>What you need</th><th>Good points</th></tr></thead><tbody>
+<tr><td><strong>Direct (DI) with an amp simulator</strong></td><td>Guitar, instrument cable, interface with an instrument input, amp sim plugin</td><td>Quiet, cheap, flexible. You can change the amp sound after recording.</td></tr>
+<tr><td><strong>Mic'd amplifier</strong></td><td>Guitar amp, microphone, interface with a mic preamp</td><td>Real amp tone, but needs a suitable place to play at volume.</td></tr>
+<tr><td><strong>Acoustic guitar with a mic</strong></td><td>Microphone, XLR cable, interface, a quiet room</td><td>Natural sound, though room noise and microphone position matter.</td></tr>
+</tbody></table></div>
+<p>If you are starting out, DI plus an amp simulator is the easiest route. Try the options in our <a href="../best-free-guitar-vst-plugins/">free guitar VST list</a>.</p>
   </section>
 
-<hr>
+  <section class="card" id="di">
+    <h2>Recording direct (DI)</h2>
+    <ol>
+<li><strong>Plug in.</strong> Connect the guitar to the interface's <strong>instrument (Hi-Z)</strong> input with a standard instrument cable. Switch the input to <strong>Inst</strong> if it has a switch.</li>
+<li><strong>Choose your audio device.</strong> In Preferences, Audio, Device, pick the interface (ASIO on Windows, Core Audio on Mac).</li>
+<li><strong>Create a track</strong> (Ctrl+T, Cmd+T on Mac), then select <strong>Input: Mono</strong> and the guitar's input number.</li>
+<li><strong>Add an amp simulator</strong> on the track with the FX button, then arm the track and turn on record monitoring so you hear the amp sim as you play.</li>
+<li><strong>Set the level</strong> so peaks reach about -12 to -6 dB on the meter. Keep the interface gain below clipping.</li>
+<li><strong>Record</strong> with Ctrl+R (Cmd+R). Keep the clean DI signal if you can, because you can change the amp tone later without playing again.</li>
+</ol>
+  </section>
 
-<div style="background:#1a1a1a; border-radius:6px; padding:28px 32px; margin:40px 0; text-align:center;">
-  <p style="font-family:Arial,sans-serif; font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#0066cc; margin:0 0 8px;">Free Download</p>
-  <h3 style="font-family:Arial,sans-serif; font-size:1.3em; font-weight:700; color:#ffffff; margin:0 0 10px;">🎹 Free REAPER Quick-Start Cheat Sheet</h3>
-  <p style="font-family:Arial,sans-serif; font-size:14px; color:#aaaaaa; margin:0 0 24px;">18 shortcuts, first-launch settings, and a free plugin starter pack — one printable page. Print it out and keep it next to your keyboard.</p>
-  <a href="../quickguide/" style="display:inline-block; background:#0066cc; color:#ffffff; font-family:Arial,sans-serif; font-size:15px; font-weight:700; padding:14px 32px; border-radius:4px; text-decoration:none;">Get My Free Cheat Sheet →</a>
-  <p style="font-family:Arial,sans-serif; font-size:12px; color:#666; margin:12px 0 0;">No spam. Unsubscribe any time.</p>
-</div>	
-	
-  <section class="card">
-    <h2>Suggested next reads (internal links)</h2>
+  <section class="card" id="amp">
+    <h2>Recording a mic'd amp</h2>
+    <p>Place a dynamic microphone close to the speaker cone, slightly off-centre, and listen for the best tone by moving it a few centimetres. Connect the microphone to a mic input, set the gain and record as above. A quiet room helps, and you only need a moderate amp volume to get good tone.</p>
+  </section>
+
+  <section class="card" id="acoustic">
+    <h2>Recording acoustic guitar</h2>
+    <p>Point a condenser microphone at the area where the neck meets the body, about 20 to 30 cm away, then adjust until the sound is balanced between string detail and body warmth. Use phantom power for a condenser mic, record in a quiet room, and keep the microphone away from the sound hole if the tone is boomy.</p>
+  </section>
+
+  <section class="card" id="fix">
+    <h2>Common problems</h2>
     <ul>
-            <li><a href="../how-to-install-vst-plugins-in-reaper/">How to Install VST Plugins in REAPER (Windows &amp; Mac)</a></li>
-      <li><a href="../wireless-midi/">Wireless MIDI (Bluetooth MIDI)</a> (new cluster)</li>
-<li><a href="../best-free-vst-plugins/">Best Free VST Plugins</a> (high traffic entry)</li>
-      <li><a href="../best-software-instruments/">Best Software Instruments</a> (paid upgrades)</li>
-      <li><a href="../midi-controllers-blog/">MIDI Controllers Blog</a></li>
+<li><strong>Hum or buzz:</strong> move away from monitors and power supplies, try another outlet and use balanced cables where possible.</li>
+<li><strong>Delay when playing:</strong> use the interface's direct monitoring or lower the buffer size. See <a href="../usb-vs-thunderbolt-audio-interface/">USB vs Thunderbolt</a> for more on latency.</li>
+<li><strong>Thin, harsh tone:</strong> check the input is set to Hi-Z, and try a different amp sim or cabinet setting.</li>
+<li><strong>Clipping:</strong> lower the gain until the meter stays well below 0 dB.</li>
+</ul>
+  </section>
+
+  <section class="card" id="after">
+    <h2>After recording</h2>
+    <p>Double a part to create a wider sound, pan the two takes left and right, add EQ to remove muddiness and use light compression for acoustic guitar. Browse our <a href="../best-free-eq-vst-plugins/">free EQ plugins</a> and <a href="../best-free-reverb-vst-plugins/">reverbs</a>.</p>
+  </section>
+
+  <section class="card" id="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Do I need an amp to record electric guitar?</h3>
+    <p>No. Plugging in directly and using an amp simulator is a very common and good-sounding approach.</p>
+    <h3>What is a DI signal?</h3>
+    <p>A direct input signal is the clean guitar signal before any amp or effect. It can be re-amped or processed later.</p>
+    <h3>Why is my guitar quiet when plugged into the interface?</h3>
+    <p>Make sure the input is set to instrument (Hi-Z) and raise the gain knob. A mic or line input will sound thin and quiet.</p>
+    <h3>Can I record guitar with a USB microphone?</h3>
+    <p>For acoustic guitar, yes. For electric guitar, use an interface with an instrument input, or a dedicated guitar interface.</p>
+    
+  </section>
+
+  <section class="card">
+    <h2>Keep reading</h2>
+    <ul>
+      <li><a href="../best-free-guitar-vst-plugins/">Best Free Guitar VST Plugins (2026): Amp Sims &amp; Cabs</a></li>
+      <li><a href="../what-is-an-audio-interface/">What Is an Audio Interface? What It Does and If You Need One</a></li>
+      <li><a href="../how-to-record-vocals-in-reaper/">How to Record Vocals in REAPER (Step-by-Step for Beginners)</a></li>
+      <li><a href="../best-audio-interfaces-for-beginners/">Best Audio Interfaces for Beginners (2026): Simple &amp; Reliable</a></li>
+      <li><a href="../how-to-build-a-home-studio-on-a-budget/">How to Build a Home Studio on a Budget (2026 Guide)</a></li>
     </ul>
   </section>
 </main>

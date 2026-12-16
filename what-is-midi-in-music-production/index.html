@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>What Is Midi In Music Production</title>
+  <title>What Is MIDI in Music Production? A Plain-English Guide</title>
   <link rel="canonical" href="https://musicusingtech.com/what-is-midi-in-music-production/">
-  <meta name="robots" content="noindex, follow">
-  <meta name="description" content="What Is Midi In Music Production guide for music production." />
+  <meta name="description" content="MIDI explained simply: what it is, what data it sends, how it differs from audio, and how MIDI keyboards, DAWs and virtual instruments work together." />
 
   <style>
     :root { --primary:#236373; --dark:#121212; --light:#f7f7f7; --white:#ffffff; }
@@ -78,28 +77,26 @@
 
 	
   <link rel="stylesheet" href="../shared/site-shell.css" />
-<meta property="og:title" content="What Is Midi In Music Production">
+<meta property="og:title" content="What Is MIDI in Music Production? A Plain-English Guide">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://musicusingtech.com/what-is-midi-in-music-production/">
 <meta property="og:site_name" content="Music Using Tech">
 <meta property="og:image" content="https://musicusingtech.com/musicusingtech.webp">
-<meta property="og:description" content="What Is Midi In Music Production guide for music production.">
+<meta property="og:description" content="MIDI explained simply: what it is, what data it sends, how it differs from audio, and how MIDI keyboards, DAWs and virtual instruments work together.">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is Midi In Music Production", "mainEntityOfPage": "https://musicusingtech.com/what-is-midi-in-music-production/", "author": {"@type": "Person", "name": "Peter Somerville"}, "publisher": {"@type": "Organization", "name": "Music Using Tech", "url": "https://musicusingtech.com/"}, "description": "What Is Midi In Music Production guide for music production."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What Is MIDI in Music Production? A Plain-English Guide", "description": "MIDI explained simply: what it is, what data it sends, how it differs from audio, and how MIDI keyboards, DAWs and virtual instruments work together.", "mainEntityOfPage": "https://musicusingtech.com/what-is-midi-in-music-production/", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "name": "Peter Somerville"}, "publisher": {"@type": "Organization", "name": "Music Using Tech", "url": "https://musicusingtech.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does MIDI carry sound?", "acceptedAnswer": {"@type": "Answer", "text": "No. MIDI carries performance data only. You need an instrument, either hardware or a software plugin, to turn it into sound."}}, {"@type": "Question", "name": "Can I use MIDI without a keyboard?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can draw notes with the mouse in your DAW's piano roll, or play notes using the computer keyboard in some programs."}}, {"@type": "Question", "name": "Is a MIDI file the same as an MP3?", "acceptedAnswer": {"@type": "Answer", "text": "No. An MP3 is recorded audio. A MIDI file is a set of note instructions that sounds different depending on the instrument playing it."}}, {"@type": "Question", "name": "Do I need an audio interface for MIDI?", "acceptedAnswer": {"@type": "Answer", "text": "Not for MIDI itself, since USB keyboards connect straight to the computer. An interface improves the audio side by lowering latency and improving sound quality."}}]}]}</script>
 </head>
 
 <body>
 <div id="site-header"></div>
 <main class="container">
   <section class="hero">
-    <h1>What Is Midi In Music Production</h1>
-    <p>
-      Quick, practical picks for finding the best audio interface for REAPER users.
-      On Windows, stability mostly comes down to good <strong>ASIO</strong> drivers; on Mac it’s <strong>Core Audio</strong>.
-    </p>
+    <h1>What Is MIDI in Music Production?</h1>
+    <p>MIDI is one of the most useful ideas in modern music making, and it is easy to misunderstand. MIDI is not sound. It is a set of instructions, a bit like sheet music for your computer, that tells an instrument what to play. This guide explains what MIDI is, what it can do and how it fits together with keyboards, your DAW and virtual instruments.</p>
+    <p><small>Last updated: December 2026</small></p>
 
-    <a class="button" href="#top-picks">Jump to top picks</a>
-    <a class="button secondary" href="../audio-interface-blog/">Read the Audio Interface Blog</a>
+    <a class="button" href="#basics">Jump to the basics</a>
+    <a class="button secondary" href="../midi-controllers-blog/">Read the MIDI Controllers Blog</a>
 
     <div class="disclosure" role="note" aria-label="Affiliate disclosure">
       <strong>Affiliate disclosure:</strong> Some links on this page may be affiliate links.
@@ -108,60 +105,77 @@
     </div>
   </section>
 
-  <section class="card" id="top-picks">
-    <h2>Best audio interface for REAPER: top picks (quick answers)</h2>
-    <p>These cover the most common buying situations.</p>
+  <section class="card" id="basics">
+    <h2>MIDI in one sentence</h2>
+    <p>MIDI stands for <strong>Musical Instrument Digital Interface</strong>. It was introduced in 1983 so that keyboards, synthesizers and computers from different makers could talk to each other. A MIDI message carries information such as <em>which note was pressed</em>, <em>how hard</em>, <em>when it started</em> and <em>when it was released</em>. It carries no recorded sound at all.</p>
+<p>This is why a MIDI file is tiny compared with an audio file, and why you can change the instrument afterwards. The same recorded piano part can be played by a grand piano, a synthesizer or a string sound just by changing which instrument receives the MIDI.</p>
+  </section>
 
-    <div class="tablewrap" aria-label="Top audio interface picks">
-      <table>
-        <thead>
-          <tr>
-            <th>Pick</th>
-            <th>Why it’s good</th>
-            <th>Best for</th>
-            <th>Link</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Focusrite Scarlett 2i2</strong> <span class="tag">All-rounder</span></td>
-            <td>Simple, reliable, and a great first interface for vocals + guitar.</td>
-            <td>Beginners, home studio starters</td>
-            <td><a class="button" href="../go/scarlett-2i2/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>Focusrite Scarlett Solo</strong> <span class="tag">Budget</span></td>
-            <td>Lowest-cost clean entry point if you record one source at a time.</td>
-            <td>Solo creators, quick demos</td>
-            <td><a class="button" href="../go/scarlett-solo/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>M-Audio AIR 192×6</strong> <span class="tag">Alternative</span></td>
-            <td>Solid value alternative if you want something different from Focusrite.</td>
-            <td>Home recording on a budget</td>
-            <td><a class="button" href="../go/m-audio-air-192x6/" rel="nofollow sponsored">Check price</a></td>
-          </tr>
-          <tr>
-            <td><strong>More inputs (8+)</strong> <span class="tag">Expand</span></td>
-            <td>When you need multiple mics/instruments (bands, drums).</td>
-            <td>Bands, drums, multi-mic setups</td>
-            <td><a class="button" href="../audio-interface-blog/">See options</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+  <section class="card" id="audio">
+    <h2>MIDI vs audio</h2>
+    <div class="tablewrap"><table style="min-width:640px"><thead><tr><th></th><th>MIDI</th><th>Audio</th></tr></thead><tbody>
+<tr><td><strong>What it is</strong></td><td>Performance instructions</td><td>A recording of actual sound</td></tr>
+<tr><td><strong>File size</strong></td><td>Very small</td><td>Large</td></tr>
+<tr><td><strong>Easy to change notes</strong></td><td>Yes, edit any note, timing or velocity</td><td>Harder, needs pitch and time tools</td></tr>
+<tr><td><strong>Change the sound later</strong></td><td>Yes, swap the instrument</td><td>No, the sound is baked in</td></tr>
+<tr><td><strong>Needs an instrument to be heard</strong></td><td>Yes</td><td>No</td></tr>
+</tbody></table></div>
+  </section>
 
-    <!-- Ad Slot (in-content). Add AdSense/Ezoic here later. -->
+  <section class="card" id="data">
+    <h2>What MIDI actually sends</h2>
+    <ul>
+<li><strong>Note on and note off</strong>: which of the 128 notes (numbered 0 to 127) is played and released.</li>
+<li><strong>Velocity</strong>: how hard the key was struck, which usually controls loudness or brightness.</li>
+<li><strong>Control change (CC)</strong>: knobs, faders and pedals, such as modulation (CC1) and sustain pedal (CC64).</li>
+<li><strong>Pitch bend</strong>: the pitch wheel on a keyboard.</li>
+<li><strong>Program change</strong>: selects a different sound or preset.</li>
+<li><strong>Channels</strong>: one MIDI connection carries 16 channels, so several instruments can share a cable.</li>
+</ul>
+  </section>
+
+  <section class="card" id="flow">
+    <h2>How MIDI fits into a home studio</h2>
+    <p>A typical setup looks like this: a <a href="../best-midi-keyboards/">MIDI keyboard</a> or pad controller sends notes to your computer by USB. Your DAW records them onto a MIDI track. The track is connected to a <a href="../what-is-a-vst-plugin/">virtual instrument plugin</a> that turns the notes into sound. You hear the result through your <a href="../what-is-an-audio-interface/">audio interface</a> or your computer's speakers.</p>
+<p>Because the notes are stored as data, you can fix a wrong note, move a part to a different key, tighten the timing (called quantising) or change the velocity of each note, all without playing it again.</p>
+  </section>
+
+  <section class="card" id="connect">
+    <h2>Ways MIDI connects</h2>
+    <ul>
+<li><strong>USB</strong>: the most common today. Most keyboards and controllers are class compliant, so they work without extra drivers.</li>
+<li><strong>5-pin DIN</strong>: the original round connector, still found on hardware synths and some keyboards. It needs an interface or adapter to reach a computer.</li>
+<li><strong>Bluetooth MIDI</strong>: handy for wireless setups. See our <a href="../wireless-midi/">wireless MIDI guide</a> for the details and limitations.</li>
+</ul>
+<p>MIDI 2.0 was published in 2020 and adds finer resolution and two-way communication, but standard MIDI 1.0 is still what nearly all gear uses day to day.</p>
+  </section>
+
+  <section class="card" id="start">
+    <h2>How to get started</h2>
+    <p>You need three things: a way to enter notes (a keyboard or your mouse), a DAW, and an instrument plugin. If you use REAPER, follow our step-by-step guide to <a href="../how-to-use-midi-keyboard-with-reaper/">using a MIDI keyboard with REAPER</a>. If you are still choosing hardware, start with our <a href="../best-midi-keyboards-for-beginners/">beginner MIDI keyboards</a> page.</p>
+  </section>
+
+  <section class="card" id="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Does MIDI carry sound?</h3>
+    <p>No. MIDI carries performance data only. You need an instrument, either hardware or a software plugin, to turn it into sound.</p>
+    <h3>Can I use MIDI without a keyboard?</h3>
+    <p>Yes. You can draw notes with the mouse in your DAW's piano roll, or play notes using the computer keyboard in some programs.</p>
+    <h3>Is a MIDI file the same as an MP3?</h3>
+    <p>No. An MP3 is recorded audio. A MIDI file is a set of note instructions that sounds different depending on the instrument playing it.</p>
+    <h3>Do I need an audio interface for MIDI?</h3>
+    <p>Not for MIDI itself, since USB keyboards connect straight to the computer. An interface improves the audio side by lowering latency and improving sound quality.</p>
+    
   </section>
 
   <section class="card">
-    <h2>Suggested next reads (internal links)</h2>
+    <h2>Keep reading</h2>
     <ul>
-            <li><a href="../how-to-install-vst-plugins-in-reaper/">How to Install VST Plugins in REAPER (Windows &amp; Mac)</a></li>
-      <li><a href="../wireless-midi/">Wireless MIDI (Bluetooth MIDI)</a> (new cluster)</li>
-<li><a href="../best-free-vst-plugins/">Best Free VST Plugins</a> (high traffic entry)</li>
-      <li><a href="../best-software-instruments/">Best Software Instruments</a> (paid upgrades)</li>
-      <li><a href="../midi-controllers-blog/">MIDI Controllers Blog</a></li>
+      <li><a href="../how-to-use-midi-keyboard-with-reaper/">How to Use a MIDI Keyboard With REAPER (Step by Step)</a></li>
+      <li><a href="../best-midi-keyboards-for-beginners/">Best MIDI Keyboards for Beginners (2026): Easy Plug-and-Play</a></li>
+      <li><a href="../best-software-instruments/">Best Software Instruments for REAPER (2026): Synths &amp; Pianos</a></li>
+      <li><a href="../wireless-midi/">Wireless MIDI (Bluetooth MIDI) – Music Using Tech</a></li>
+      <li><a href="../midi-controllers-blog/">Do You Need a MIDI Controller? Types, Features &amp; Setup</a></li>
     </ul>
   </section>
 </main>
