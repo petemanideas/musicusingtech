@@ -18,6 +18,20 @@
           <li><a href="${root}home-studio-guide/">The Home Studio Setup Guide</a></li>
           <li><a href="${root}tools/wavelab/">Wave Lab — Free Audio Tool</a></li>
           <li><a href="${root}music-production-deals/">Music Production Deals</a></li>
+          <li class="submenu-label">Start here</li>
+          <li><a href="${root}what-is-a-vst-plugin/">What Is a VST Plugin?</a></li>
+          <li><a href="${root}what-is-midi-in-music-production/">What Is MIDI?</a></li>
+          <li><a href="${root}what-is-an-audio-interface/">What Is an Audio Interface?</a></li>
+          <li><a href="${root}how-many-audio-interface-inputs/">How Many Inputs Do You Need?</a></li>
+          <li><a href="${root}usb-vs-thunderbolt-audio-interface/">USB vs Thunderbolt</a></li>
+          <li class="submenu-label">REAPER how-tos</li>
+          <li><a href="${root}how-to-install-vst-plugins-in-reaper/">Install VST Plugins in REAPER</a></li>
+          <li><a href="${root}how-to-use-midi-keyboard-with-reaper/">Use a MIDI Keyboard With REAPER</a></li>
+          <li><a href="${root}how-to-record-vocals-in-reaper/">Record Vocals in REAPER</a></li>
+          <li><a href="${root}how-to-record-guitar-in-reaper/">Record Guitar in REAPER</a></li>
+          <li class="submenu-label">Choosing a MIDI keyboard</li>
+          <li><a href="${root}25-vs-49-vs-61-key-midi-keyboard/">25 vs 49 vs 61 Keys</a></li>
+          <li><a href="${root}do-you-need-weighted-keys-midi/">Do You Need Weighted Keys?</a></li>
         </ul>
       </div>
 
